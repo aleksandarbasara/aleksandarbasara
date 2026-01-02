@@ -40,7 +40,6 @@ Whether you're building an inference pipeline or choosing between Snowflake and 
 
 - Edge AI & real-time perception systems  
 - Autonomous ISR, drones, embedded intelligence  
-- Tactical UIs, devcontainers, AI + ops convergence
 
 ---
 
