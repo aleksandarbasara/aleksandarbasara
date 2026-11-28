@@ -1,56 +1,43 @@
-# 🧠 Aleks Basara
+# Aleksandar Basara (Aleks Basara)
 
-**Founder at [Neural Assembly](https://neural-assembly.com)**  
-**Co-founder at [Valanor](https://valanor.co)**  
-_AI systems and data infrastructure, built with intention._
+**Managing Director at [Valanor](https://valanor.co/en) · Software, Data & AI Engineering**
 
-> “Foundations before futures.”
+I work at the intersection of software architecture, custom software development, system integration, and data and AI engineering. My focus is on engineering decisions, architectural constraints, and the development and evolution of software systems.
 
----
+I write about these topics in [Valanor Insights](https://valanor.co/en/insights/), with an emphasis on how systems are designed, integrated, evaluated, and operated in practice.
 
-## What I Do
+## Areas of expertise
 
-I help organizations make smarter technical bets — by separating the hype from the infrastructure.
+- **Software architecture** — architectural decisions, system boundaries and maintainability.
+- **Custom software development** — business applications, APIs and digital platforms.
+- **System integration** — interfaces, interoperability and existing enterprise systems.
+- **Data engineering** — data infrastructure, pipelines, data models and analytics.
+- **AI and machine learning** — applied AI, production AI agents, evaluation and observability.
 
-### At Neural Assembly:
-- 🧭 AI consulting, education & PoCs  
-- 🛠️ Focused work with LLMs, agents, and edge intelligence  
-- 🎓 Teaching teams how to actually build, not just experiment
+## Professional affiliations
 
-### At Valanor:
-- 🏗️ Modern data stack advisory (BigQuery, Databricks, dbt)  
-- 📦 E-commerce infrastructure & analytics  
-- 📊 Execution-focused, tech-agnostic data strategy
+- **[Valanor](https://valanor.co/en)** — Managing Director; consulting and diagnostics, platform engineering, and data & AI engineering. Stuttgart, Germany.
+- **[Neural Assembly](https://neural-assembly.com)** — Founder; AI consulting, education and technical prototyping.
 
----
+## Writing and research interests
 
-## What I Believe
+- [Valanor Insights](https://valanor.co/en/insights/) — software engineering, data infrastructure, AI systems and technical decision-making.
+- [Substack](https://substack.com/@aleksbasara) — personal publishing profile.
+- Additional technical interests: edge AI, real-time perception and embedded intelligence.
 
-- Buzzwords aren’t architecture.  
-- Most PoCs are a waste of time.  
-- Your system should make sense to the people running it.
+## Professional profiles
 
-Whether you're building an inference pipeline or choosing between Snowflake and BigQuery — clarity comes first.
+| Platform | Profile |
+| --- | --- |
+| GitHub | [aleksandarbasara](https://github.com/aleksandarbasara) |
+| LinkedIn | [aleksbasara](https://www.linkedin.com/in/aleksbasara/) |
+| X | [@AleksBasara](https://x.com/AleksBasara) |
+| Instagram | [@aleksbasara](https://www.instagram.com/aleksbasara) |
+| Reddit | [u/abasara](https://www.reddit.com/user/abasara/) |
+| Substack | [@aleksbasara](https://substack.com/@aleksbasara) |
 
-> **Foundations before futures. Always.**
+## Contact
 
----
+For professional inquiries: [aleks@valanor.co](mailto:aleks@valanor.co).
 
-## 🛰️ Interests
-
-- Edge AI & real-time perception systems  
-- Autonomous ISR, drones, embedded intelligence  
-
----
-
-## 🌐 Connect
-
-- 🌐 [neural-assembly.com](https://neural-assembly.com)  
-- 🏢 [valanor.co](https://valanor.co)  
-- 🔗 [linkedin.com/in/aleksbasara](https://linkedin.com/in/aleksbasara)  
-- ✖️ [twitter.com/aleksbasara](https://twitter.com/aleksbasara)  
-- 💻 [github.com/aleksandarbasara](https://github.com/aleksandarbasara)
-
----
-
-_If you're building something technical and want to make sure it survives first contact with reality — let’s talk._
+> Foundations before futures.
