@@ -2,9 +2,7 @@
 
 **Managing Director at [Valanor](https://valanor.co/en) · Software, Data & AI Engineering**
 
-I work at the intersection of software architecture, custom software development, system integration, and data and AI engineering. My focus is on engineering decisions, architectural constraints, and the development and evolution of software systems.
-
-I write about these topics in [Valanor Insights](https://valanor.co/en/insights/), with an emphasis on how systems are designed, integrated, evaluated, and operated in practice.
+I help companies make technology decisions that preserve their ability to adapt as business needs change. That includes weighing custom development against off-the-shelf software, designing data architectures for enterprise AI, and evaluating AI agents based on how they behave in production.
 
 ## Areas of expertise
 
