@@ -1,8 +1,10 @@
 # Aleksandar Basara (Aleks Basara)
 
-**Managing Director at [Valanor](https://valanor.co/en) · Software, Data & AI Engineering**
+**Managing Director at [Valanor](https://valanor.co/en) · Technology Strategy & Engineering**
 
-I help companies make technology decisions that preserve their ability to adapt as business needs change. That includes weighing custom development against off-the-shelf software, designing data architectures for enterprise AI, and evaluating AI agents based on how they behave in production.
+I help companies turn business priorities into technology decisions about what to build, what to buy, and how to integrate and operate the resulting systems. My work spans software architecture, data platforms, enterprise AI, edge AI, and embedded systems.
+
+For enterprise AI, I focus on the data architecture teams need and how they evaluate AI agents in production. For edge AI and embedded systems, I focus on how latency, compute, connectivity, and hardware constraints shape where processing happens and how systems operate in the field.
 
 ## Areas of expertise
 
@@ -11,6 +13,8 @@ I help companies make technology decisions that preserve their ability to adapt 
 - **System integration** — interfaces, interoperability and existing enterprise systems.
 - **Data engineering** — data infrastructure, pipelines, data models and analytics.
 - **AI and machine learning** — applied AI, production AI agents, evaluation and observability.
+- **Edge AI** — on-device inference, real-time perception, and trade-offs between edge and cloud processing.
+- **Embedded systems** — software architecture for hardware-constrained devices, sensor integration, and connectivity.
 
 ## Professional affiliations
 
@@ -21,7 +25,6 @@ I help companies make technology decisions that preserve their ability to adapt 
 
 - [Valanor Insights](https://valanor.co/en/insights/) — software engineering, data infrastructure, AI systems and technical decision-making.
 - [Substack](https://substack.com/@aleksbasara) — personal publishing profile.
-- Additional technical interests: edge AI, real-time perception and embedded intelligence.
 
 ## Professional profiles
 
